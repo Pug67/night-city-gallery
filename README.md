@@ -1,17 +1,10 @@
-GOTOWA STRONA WWW — NIGHT CITY
+# Night City – galeria z gry Cyberpunk 2077
 
-Pliki:
-- index.html — strona główna
-- style.css — wygląd strony
-- script.js — filtrowanie galerii i powiększanie kadrów
-- images/ — zrzuty ekranu
+Projekt przygotowałem w ramach zajęć z Amazon Web Services.
+Galeria zawiera 18 zrzutów ekranu z Night City. Zdjęcia można
+filtrować i powiększać po kliknięciu.
 
-Wgrywanie do Amazon S3:
-1. Rozpakuj archiwum na komputerze.
-2. Wgraj do głównego katalogu bucketu plik index.html, style.css i script.js.
-3. Wgraj cały folder images wraz z zawartością.
-4. W ustawieniach Static website hosting wpisz jako Index document: index.html.
+Stronę zbudowałem w HTML, CSS i JavaScript. Pliki umieściłem
+w Amazon S3, a stronę udostępniłem przez Amazon CloudFront z użyciem HTTPS.
 
-Nie umieszczaj tych plików w dodatkowym podfolderze bucketu. Plik index.html powinien być widoczny od razu na głównej liście obiektów.
-
-Strona używa Google Fonts do pobrania krojów pisma. Jeśli fonty zewnętrzne nie będą dostępne, przeglądarka zastosuje czcionki zastępcze.
+[Otwórz galerię Night City](https://d1771bse7v5k6o.cloudfront.net/#start)
